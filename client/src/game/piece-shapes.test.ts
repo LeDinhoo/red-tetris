@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { PIECE_TYPES, SHAPES, MATRIX_SIZE, I, J, L, O, S, T, Z, EMPTY, PENALTY } from './pieces';
+import { PIECE_TYPES, SHAPES, MATRIX_SIZE, I, J, L, O, S, T, Z, EMPTY, PENALTY } from './piece-shapes';
 
 const PIECE_NAMES: Readonly<Record<number, string>> = {
   [I]: 'I',

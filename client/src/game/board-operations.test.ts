@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { BOARD_HEIGHT, BOARD_WIDTH, createBoard, type Board, type Piece } from './board';
-import { mergePiece, clearLines, addPenaltyLines } from './operations';
-import { EMPTY, PENALTY, I, O, T } from './pieces';
+import { mergePiece, clearLines, addPenaltyLines } from './board-operations';
+import { EMPTY, PENALTY, I, O, T } from './piece-shapes';
 
 type Filled = readonly [x: number, y: number, value: number];
 

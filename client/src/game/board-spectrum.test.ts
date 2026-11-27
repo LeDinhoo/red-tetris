@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { BOARD_HEIGHT, BOARD_WIDTH, createBoard, type Board } from './board';
-import { addPenaltyLines } from './operations';
-import { getSpectrum } from './spectrum';
+import { addPenaltyLines } from './board-operations';
+import { getSpectrum } from './board-spectrum';
 
 type Filled = readonly [x: number, y: number, value: number];
 

@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { Game, STATUS, MAX_BATCH, MAX_SEQUENCE } from './Game.js';
+import { GameRoom, STATUS, MAX_BATCH, MAX_SEQUENCE } from './GameRoom.js';
 import { Player } from './Player.js';
 
 const makeRng = () => {
@@ -8,7 +8,7 @@ const makeRng = () => {
 };
 
 const makeGame = (names = ['alice', 'bob']) => {
-  const game = new Game('room', makeRng());
+  const game = new GameRoom('room', makeRng());
   names.forEach((name) => game.addPlayer(new Player(name, name)));
   return game;
 };
@@ -23,7 +23,7 @@ const validSpectrum = () => Array.from({ length: 10 }, (_, i) => i);
 
 describe('new game', () => {
   it('is waiting, empty, and has no winner', () => {
-    const game = new Game('room');
+    const game = new GameRoom('room');
     expect(game.name).toBe('room');
     expect(game.status).toBe(STATUS.WAITING);
     expect(game.winner).toBeNull();
@@ -148,7 +148,7 @@ describe('start', () => {
   });
 
   it('refuses when there is nobody in the room', () => {
-    const game = new Game('room');
+    const game = new GameRoom('room');
     expect(game.start('alice')).toEqual({ ok: false, error: 'NOT_HOST' });
   });
 

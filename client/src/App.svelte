@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Game from './components/Game.svelte';
+  import TetrisGame from './components/TetrisGame.svelte';
 </script>
 
-<Game />
+<TetrisGame />

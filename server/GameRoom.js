@@ -12,7 +12,7 @@ export const MAX_BATCH = 50;
 
 export const MAX_SEQUENCE = 10000;
 
-export class Game {
+export class GameRoom {
   constructor(name, rng = Math.random) {
     this.name = name;
     this.rng = rng;

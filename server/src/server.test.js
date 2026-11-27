@@ -18,7 +18,7 @@ const connect = (socket) => new Promise((resolve, reject) => {
 
 beforeAll(async () => {
   process.env.PORT = String(30000 + (process.pid % 30000));
-  ({ io, games } = await import('./index.js'));
+  ({ io, games } = await import('./server.js'));
   const url = `http://127.0.0.1:${process.env.PORT}`;
   alice = createClient(url, { autoConnect: false });
   bob = createClient(url, { autoConnect: false });

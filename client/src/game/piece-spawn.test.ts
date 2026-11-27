@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { createBoard, getPieceCells, type Board } from './board';
-import { createPiece, spawnPiece } from './spawn';
-import { PIECE_TYPES, I, O } from './pieces';
+import { createPiece, spawnPiece } from './piece-spawn';
+import { PIECE_TYPES, I, O } from './piece-shapes';
 
 type Filled = readonly [x: number, y: number, value: number];
 

@@ -1,8 +1,8 @@
 
 import { createBoard, type Board, type Piece } from './board';
-import * as movement from './movement';
-import { addPenaltyLines, clearLines, mergePiece } from './operations';
-import { spawnPiece } from './spawn';
+import * as movement from './piece-movement';
+import { addPenaltyLines, clearLines, mergePiece } from './board-operations';
+import { spawnPiece } from './piece-spawn';
 
 export type GameState = {
   readonly board: Board;

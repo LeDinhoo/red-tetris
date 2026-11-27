@@ -2,8 +2,8 @@ import { expect, it } from 'vitest';
 import { render } from 'svelte/server';
 import App from '../App.svelte';
 import { createBoard } from '../game/board';
-import Board from './Board.svelte';
-import Game from './Game.svelte';
+import GameBoard from './GameBoard.svelte';
+import TetrisGame from './TetrisGame.svelte';
 
 const originalWindow = Object.getOwnPropertyDescriptor(globalThis, 'window');
 
@@ -23,7 +23,7 @@ function renderAt(pathname: string, renderPage: () => string) {
 
 it('renders a 10×20 board with its cell colors', () => {
   const board = createBoard().map((row, y) => row.map((_, x) => (x + y) % 9));
-  const { body } = render(Board, { props: { board } });
+  const { body } = render(GameBoard, { props: { board } });
 
   expect(body.match(/aspect-square/g)).toHaveLength(200);
   for (const color of [
@@ -35,7 +35,7 @@ it('renders a 10×20 board with its cell colors', () => {
 });
 
 it('renders the invalid URL state', () => {
-  const body = renderAt('/', () => render(Game).body);
+  const body = renderAt('/', () => render(TetrisGame).body);
 
   expect(body).toContain('Invalid game URL');
   expect(body).toContain('Use /room/player to start a game.');

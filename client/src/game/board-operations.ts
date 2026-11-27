@@ -1,6 +1,6 @@
 
 import { BOARD_WIDTH, getPieceCells, type Board, type Piece } from './board';
-import { EMPTY, PENALTY } from './pieces';
+import { EMPTY, PENALTY } from './piece-shapes';
 
 const createEmptyRow = (): ReadonlyArray<number> =>
   Array.from({ length: BOARD_WIDTH }, () => EMPTY);

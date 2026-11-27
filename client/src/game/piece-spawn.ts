@@ -1,7 +1,7 @@
 
 import { BOARD_WIDTH, type Board, type Piece } from './board';
-import { isValidPosition } from './movement';
-import { I, MATRIX_SIZE } from './pieces';
+import { isValidPosition } from './piece-movement';
+import { I, MATRIX_SIZE } from './piece-shapes';
 
 export const createPiece = (type: number): Piece => ({
   type,

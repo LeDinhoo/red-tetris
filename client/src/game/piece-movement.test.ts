@@ -8,8 +8,8 @@ import {
   canMoveDown,
   rotate,
   hardDrop,
-} from './movement';
-import { I, O, T } from './pieces';
+} from './piece-movement';
+import { I, O, T } from './piece-shapes';
 
 const BLOCK = 1;
 

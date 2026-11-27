@@ -3,7 +3,7 @@ import { createServer } from 'node:http';
 import { dirname, resolve } from 'node:path';
 import { Server } from 'socket.io';
 import { fileURLToPath } from 'node:url';
-import { Game } from '../Game.js';
+import { GameRoom } from '../GameRoom.js';
 import { Player } from '../Player.js';
 
 const app = express();
@@ -24,7 +24,7 @@ export const games = new Map();
 export const getGame = (name) => {
   let game = games.get(name);
   if (!game) {
-    game = new Game(name);
+    game = new GameRoom(name);
     games.set(name, game);
   }
   return game;

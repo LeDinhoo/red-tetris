@@ -11,8 +11,8 @@ import {
   softDrop,
   receivePenalty,
   type GameState,
-} from './game';
-import { EMPTY, PENALTY, O, T } from './pieces';
+} from './game-state';
+import { EMPTY, PENALTY, O, T } from './piece-shapes';
 
 type Filled = readonly [x: number, y: number, value: number];
 

@@ -45,10 +45,10 @@ Players using the same room segment join the same game. Names must be non-blank 
 ## Architecture
 
 - `client/src/game/*` contains immutable Tetris mechanics.
-- `client/src/components/Game.svelte` handles the browser UI and Socket.IO.
-- `server/Game.js`, `Player.js` and `Piece.js` contain room rules and validation.
-- `server/src/index.js` serves the built SPA and static assets, and handles HTTP and Socket.IO.
-- The server stores rooms in an in-memory `Map<room, Game>`.
+- `client/src/components/TetrisGame.svelte` handles the browser UI and Socket.IO.
+- `server/GameRoom.js`, `Player.js` and `Piece.js` contain room rules and validation.
+- `server/src/server.js` serves the built SPA and static assets, and handles HTTP and Socket.IO.
+- The server stores rooms in an in-memory `Map<room, GameRoom>`.
 
 ## Tests
 
@@ -71,4 +71,4 @@ npm run coverage
 
 ## Protocol
 
-See [PROTOCOL.md](PROTOCOL.md) for the existing Socket.IO events and payloads.
+See [socket-protocol.md](socket-protocol.md) for the existing Socket.IO events and payloads.

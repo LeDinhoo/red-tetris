@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { BOARD_HEIGHT, BOARD_WIDTH, createBoard, getPieceCells, type Piece } from './board';
-import { EMPTY, PIECE_TYPES, SHAPES, I, O, T } from './pieces';
+import { EMPTY, PIECE_TYPES, SHAPES, I, O, T } from './piece-shapes';
 
 describe('board dimensions', () => {
   it('is 10 columns wide and 20 rows tall', () => {

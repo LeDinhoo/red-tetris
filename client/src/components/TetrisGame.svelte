@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { mergePiece } from "../game/operations";
+    import { mergePiece } from "../game/board-operations";
     import {
         addPieces,
         createGame,
@@ -10,12 +10,12 @@
         moveRight,
         rotate,
         softDrop,
-    } from "../game/game";
-    import { getSpectrum } from "../game/spectrum";
-    import BoardView from "./Board.svelte";
+    } from "../game/game-state";
+    import { getSpectrum } from "../game/board-spectrum";
+    import GameBoard from "./GameBoard.svelte";
     import { io } from "socket.io-client";
 
-    const TICK_MS = 800;
+    const TICK_MS = 400;
 
     const identity = (() => {
         const match = /^\/([^/]+)\/([^/]+)$/.exec(window.location.pathname);
@@ -275,7 +275,7 @@
 
     <div class="flex w-full max-w-5xl flex-wrap items-start justify-center gap-6">
         <div class="relative shrink-0">
-            <BoardView board={visibleBoard} />
+            <GameBoard board={visibleBoard} />
             {#if game.lost}
                 <div
                     class="absolute inset-0 flex items-center justify-center bg-black/70 text-2xl font-bold"

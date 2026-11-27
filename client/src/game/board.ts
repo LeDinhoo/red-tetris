@@ -1,5 +1,5 @@
 
-import { EMPTY, SHAPES, type Cell } from './pieces';
+import { EMPTY, SHAPES, type Cell } from './piece-shapes';
 
 export const BOARD_WIDTH = 10;
 export const BOARD_HEIGHT = 20;

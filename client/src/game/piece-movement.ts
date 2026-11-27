@@ -1,6 +1,6 @@
 
 import { BOARD_HEIGHT, BOARD_WIDTH, getPieceCells, type Board, type Piece } from './board';
-import { EMPTY } from './pieces';
+import { EMPTY } from './piece-shapes';
 
 export const isValidPosition = (board: Board, piece: Piece): boolean =>
   getPieceCells(piece).every(([x, y]) => {
